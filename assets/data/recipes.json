@@ -1,0 +1,79 @@
+[
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Špagety Boloňské",
+    "category": "Těstoviny",
+    "image": "https://images.unsplash.com/photo-1622973536968-3ead9e780960?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+    "time": 45,
+    "servings": 4,
+    "ingredients": [
+      {"name": "Špagety", "quantity": 400, "unit": "g"},
+      {"name": "Mleté hovězí", "quantity": 500, "unit": "g"},
+      {"name": "Mrkev", "quantity": 1, "unit": "ks"},
+      {"name": "Celer", "quantity": 1, "unit": "ks"},
+      {"name": "Rajčatové pyré", "quantity": 400, "unit": "g"},
+      {"name": "Cibule", "quantity": 1, "unit": "ks"},
+      {"name": "Česnek", "quantity": 2, "unit": "stroužky"},
+      {"name": "Olivový olej", "quantity": 2, "unit": "lžíce"},
+      {"name": "Sůl", "quantity": 1, "unit": "lžička"},
+      {"name": "Pepř", "quantity": 1, "unit": "lžička"}
+    ],
+    "steps": [
+      "Nakrájejte zeleninu nadrobno.",
+      "Rozpalte olej a orestujte cibuli, mrkev, celer a česnek.",
+      "Přidejte mleté maso a orestujte dohněda.",
+      "Zalijte rajčatovým pyré, dochuťte a duste 25 minut.",
+      "Uvařte špagety a podávejte s masovou směsí."
+    ]
+  },
+  {
+    "id": "chicken-salad",
+    "name": "Kuřecí salát",
+    "category": "Saláty",
+    "image": "https://images.unsplash.com/photo-1671898295493-b8a75407dadb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1307",
+    "time": 20,
+    "servings": 2,
+    "ingredients": [
+      {"name": "Kuřecí prsa", "quantity": 200, "unit": "g"},
+      {"name": "Smíšené listy", "quantity": 100, "unit": "g"},
+      {"name": "Cherry rajčata", "quantity": 8, "unit": "ks"},
+      {"name": "Okurka", "quantity": 0.5, "unit": "ks"},
+      {"name": "Feta", "quantity": 80, "unit": "g"},
+      {"name": "Olivový olej", "quantity": 2, "unit": "lžíce"},
+      {"name": "Citronová šťáva", "quantity": 1, "unit": "lžíce"},
+      {"name": "Sůl", "quantity": 0.5, "unit": "lžička"},
+      {"name": "Pepř", "quantity": 0.25, "unit": "lžička"}
+    ],
+    "steps": [
+      "Opečte kuřecí maso na pánvi a nakrájejte.",
+      "V míse smíchejte zeleninu a sýr.",
+      "Zamíchejte olej se šťávou a dochuťte.",
+      "Přidejte kuře a promíchejte.",
+      "Podávejte ihned."
+    ]
+  },
+  {
+    "id": "pancakes",
+    "name": "Lívance",
+    "category": "Snídaně",
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+    "time": 30,
+    "servings": 4,
+    "ingredients": [
+      {"name": "Hladká mouka", "quantity": 200, "unit": "g"},
+      {"name": "Mléko", "quantity": 300, "unit": "ml"},
+      {"name": "Vejce", "quantity": 2, "unit": "ks"},
+      {"name": "Máslo", "quantity": 50, "unit": "g"},
+      {"name": "Cukr", "quantity": 1, "unit": "lžíce"},
+      {"name": "Prášek do pečiva", "quantity": 1, "unit": "lžička"},
+      {"name": "Sůl", "quantity": 0.5, "unit": "lžička"}
+    ],
+    "steps": [
+      "Smíchejte suché suroviny.",
+      "Přidejte mléko, vejce a máslo a vyšlehejte těsto.",
+      "Nechte těsto odpočinout 10 minut.",
+      "Smažte lívance na rozehřáté pánvi.",
+      "Podávejte s oblíbenými polevami."
+    ]
+  }
+]
